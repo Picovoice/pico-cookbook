@@ -1,2 +1,2 @@
-pvleopard==3.0.1
+pvleopard==3.1.0
 pvorca==4.0.0
