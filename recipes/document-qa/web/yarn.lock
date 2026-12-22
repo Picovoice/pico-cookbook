@@ -955,10 +955,10 @@
   dependencies:
     "@picovoice/web-utils" "=1.4.3"
 
-"@picovoice/orca-web@^3.0.0":
-  version "3.0.0"
-  resolved "https://registry.yarnpkg.com/@picovoice/orca-web/-/orca-web-3.0.0.tgz#774f76a827f1ad09c0557c163e1b6f0af0f250bf"
-  integrity sha512-ZkUDA0zgjHQupFWOtUnpNskvDiqZdYx5DXCh2Mypzz/f8YvQ8YavrGvyDM2o9n/nei4PF2Czck6x4YtxMl/5vA==
+"@picovoice/orca-web@^4.0.0":
+  version "4.0.0"
+  resolved "https://registry.yarnpkg.com/@picovoice/orca-web/-/orca-web-4.0.0.tgz#1a7de466b741d8207d5e63eb101288a918a3955e"
+  integrity sha512-2EfW01hfONSPHvfb4NhkpVrzVT4jZaP7CeE0KssI9+GR7a4CximC+FiprYR/Z5sNtQV7fIyPux9G4qS+weW0bw==
   dependencies:
     "@picovoice/web-utils" "=1.4.3"
 
@@ -3275,9 +3275,9 @@ shebang-regex@^3.0.0:
   integrity sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A==
 
 shell-quote@^1.6.1:
-  version "1.8.4"
-  resolved "https://registry.yarnpkg.com/shell-quote/-/shell-quote-1.8.4.tgz#2edd9a4dcefc96649e2e2cb12f637b1f1d92a190"
-  integrity sha512-VsC6n6vz1ihYYyZZwX7YZSF5l5x36ca17OC+a69h94YqB7X6XLwf+5MOgynYir2SLFUbl8gIYvBo8K8RoNQ6bQ==
+  version "1.12.0"
+  resolved "https://registry.yarnpkg.com/shell-quote/-/shell-quote-1.12.0.tgz#e98fdfd2e921d8a58ae2820f4fc0f75c39f09675"
+  integrity sha512-PcByqNyT/38F2kDNi006HAMRJaULuBzq/FOsw3qdZvX/GA9W/jamDaRskgHjubHiftXK5sIFxLNkvrXUwcof6Q==
 
 side-channel-list@^1.0.0:
   version "1.0.0"
