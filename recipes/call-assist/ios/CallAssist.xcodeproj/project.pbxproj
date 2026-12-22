@@ -380,7 +380,7 @@
 			repositoryURL = "https://github.com/picovoice/orca";
 			requirement = {
 				kind = exactVersion;
-				version = 3.0.0;
+				version = 4.0.0;
 			};
 		};
 		3437690B2FA56EAA00E01072 /* XCRemoteSwiftPackageReference "rhino" */ = {

@@ -14,7 +14,7 @@ DEMO = "call-screen"
 
 ANIMALS = [
     ("cheetah", "4.0.1"),
-    ("orca", "3.0.0"),
+    ("orca", "4.0.0"),
 ]
 
 COPIES = {

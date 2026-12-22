@@ -610,7 +610,7 @@
 			repositoryURL = "https://github.com/picovoice/orca";
 			requirement = {
 				kind = exactVersion;
-				version = 3.0.0;
+				version = 4.0.0;
 			};
 		};
 		34C504CD2D271A440003405B /* XCRemoteSwiftPackageReference "cheetah" */ = {
