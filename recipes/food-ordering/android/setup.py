@@ -12,7 +12,7 @@ from typing import Tuple
 
 
 ANIMALS = [
-    ("orca", "3.0.0"),
+    ("orca", "4.0.0"),
 ]
 
 COPIES = {

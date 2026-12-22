@@ -1,4 +1,4 @@
-pvorca~=3.0.1
+pvorca~=4.0.0
 pvporcupine~=4.0.3
 pvrecorder~=1.2.7
 pvrhino~=4.1.0

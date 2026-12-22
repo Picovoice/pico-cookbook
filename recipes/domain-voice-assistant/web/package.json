@@ -21,7 +21,7 @@
   "dependencies": {
     "@picovoice/cheetah-web": "4.2.0",
     "@picovoice/cobra-web": "^3.0.1",
-    "@picovoice/orca-web": "3.1.2",
+    "@picovoice/orca-web": "4.0.0",
     "@picovoice/picollm-web": "^2.1.4",
     "@picovoice/porcupine-web": "4.0.0",
     "@picovoice/web-voice-processor": "^4.0.9"

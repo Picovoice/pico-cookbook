@@ -66,5 +66,5 @@ dependencies {
     implementation 'ai.picovoice:porcupine-android:4.0.2'
     implementation 'ai.picovoice:cheetah-android:4.2.0'
     implementation 'ai.picovoice:picollm-android:2.1.4'
-    implementation 'ai.picovoice:orca-android:3.1.2'
+    implementation 'ai.picovoice:orca-android:4.0.0'
 }

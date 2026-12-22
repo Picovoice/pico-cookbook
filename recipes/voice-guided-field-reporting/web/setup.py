@@ -14,7 +14,7 @@ from typing import Tuple
 
 ANIMALS = [
     ("cheetah", "4.0.0"),
-    ("orca", "3.0.0"),
+    ("orca", "4.0.0"),
     ("porcupine", "4.0.0"),
     ("rhino", "4.1.0"),
 ]
