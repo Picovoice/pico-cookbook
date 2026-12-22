@@ -31,11 +31,7 @@ jobs:
         recipe: [ 'recipes/llm-voice-assistant/python/cli' ]
         exclude:
           - device: gpu
-            machine: rpi4-32
-          - device: gpu
             machine: rpi4-64
-          - device: gpu
-            machine: rpi5-32
           - device: gpu
             machine: rpi5-64
           - device: gpu
